@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the associated manuscript when available."
+title: "Épena flood and healthcare accessibility: aggregate reproducibility materials"
+type: software
+authors:
+  - family-names: Batchi-Bouyou
+    given-names: Armel Landry
+    affiliation: Public Interest Science Center
+version: 0.1.0
+date-released: 2026-11-27
