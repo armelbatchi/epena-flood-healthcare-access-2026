@@ -1,0 +1,29 @@
+metric,value,unit,wilson_95_lower,wilson_95_upper
+flood_sensitivity,0.8722222222222222,proportion,0.8155638865813233,0.9133250205214758
+flood_specificity,0.9136363636363637,proportion,0.8690608204720326,0.9440146524938099
+flood_accuracy,0.895,proportion,0.8611090149132419,0.921376272562664
+flood_ppv,0.8920454545454546,proportion,0.8375504777938719,0.9297920521485094
+flood_npv,0.8973214285714286,proportion,0.8506437017667746,0.9306012960546352
+alert_sensitivity,0.8157894736842105,proportion,0.665811419288686,0.9077823481477872
+alert_specificity,0.8918918918918919,proportion,0.8316021691644995,0.9323525563823722
+alert_accuracy,0.8763440860215054,proportion,0.8212864315125477,0.916171028357851
+alert_ppv,0.6595744680851063,proportion,0.5167092456194193,0.7783255615622839
+alert_npv,0.9496402877697842,proportion,0.899701627531115,0.9753944477400697
+july_august_rain_departure,-33.877551020408156,percent,,
+october_rain_departure,80.0494641384996,percent,,
+affected_people_per_household,6.113586559532505,people/household,,
+village_indicator_sensitivity,0.9090909090909091,proportion,0.6226415635484043,0.9837678271141151
+village_indicator_specificity,0.8181818181818182,proportion,0.523019438039156,0.9486323102539149
+access_before,0.7727272727272727,proportion,,
+access_during,0.45454545454545453,proportion,,
+access_difference,-31.818181818181817,percentage points,,
+within_both_periods,8.0,villages,,
+outside_both_periods,3.0,villages,,
+median_travel_time_difference,54.0,minutes,,
+exposed_consultation_change,-39.0625,percent,,
+comparison_consultation_change,-6.5573770491803245,percent,,
+crude_ratio_of_relative_changes,0.6521381578947368,ratio,,
+referral_before,0.7326732673267327,proportion,0.6390055396933065,0.8092903971305228
+referral_during,0.47560975609756095,proportion,0.37104979924785914,0.5823526702004385
+referral_difference,-25.70635112291717,percentage points,,
+alert_reference_prevalence,0.20430107526881722,proportion,,
